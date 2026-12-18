@@ -1,0 +1,28 @@
+{
+  "day": "2026-11-03",
+  "before": {
+    "count": 4,
+    "checksum": [
+      45.35,
+      215.7,
+      22
+    ]
+  },
+  "after_first": {
+    "count": 4,
+    "checksum": [
+      45.35,
+      215.7,
+      22
+    ]
+  },
+  "after_second": {
+    "count": 4,
+    "checksum": [
+      45.35,
+      215.7,
+      22
+    ]
+  },
+  "idempotent": true
+}
