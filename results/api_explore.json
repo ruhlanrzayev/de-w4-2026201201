@@ -1,0 +1,12 @@
+{
+  "day": "2026-11-03",
+  "per_page": 20,
+  "pages_with_data": 5,
+  "rows": 96,
+  "statuses": {
+    "200": 5,
+    "404": 1
+  },
+  "retry_after_values": [],
+  "wrong_path_status": 404
+}
