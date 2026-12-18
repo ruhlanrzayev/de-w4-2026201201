@@ -1,0 +1,14 @@
+2026-12-18 07:12:53,952 | INFO | extract | REQUEST day=2026-12-18 page=1 attempt=1
+2026-12-18 07:12:54,014 | INFO | extract | RESPONSE status=200 day=2026-12-18 page=1 attempt=1 bytes=2075
+2026-12-18 07:12:54,016 | INFO | extract | REQUEST day=2026-12-18 page=2 attempt=1
+2026-12-18 07:12:54,019 | INFO | extract | RESPONSE status=200 day=2026-12-18 page=2 attempt=1 bytes=2072
+2026-12-18 07:12:54,020 | INFO | extract | REQUEST day=2026-12-18 page=3 attempt=1
+2026-12-18 07:12:54,022 | INFO | extract | RESPONSE status=200 day=2026-12-18 page=3 attempt=1 bytes=2070
+2026-12-18 07:12:54,022 | INFO | extract | REQUEST day=2026-12-18 page=4 attempt=1
+2026-12-18 07:12:54,024 | INFO | extract | RESPONSE status=200 day=2026-12-18 page=4 attempt=1 bytes=2073
+2026-12-18 07:12:54,025 | INFO | extract | REQUEST day=2026-12-18 page=5 attempt=1
+2026-12-18 07:12:54,026 | INFO | extract | RESPONSE status=200 day=2026-12-18 page=5 attempt=1 bytes=1669
+2026-12-18 07:12:54,027 | INFO | extract | EXTRACT_DONE day=2026-12-18 pages=5 rows=96
+2026-12-18 07:12:56,738 | INFO | transform | SILVER_DONE day=2026-12-18 rows=96 sensors=4
+2026-12-18 07:12:56,753 | INFO | transform | GOLD_DONE day=2026-12-18 rows=4
+2026-12-18 07:12:58,594 | INFO | load | LOAD_DONE day=2026-12-18 upserted=4 table_rows=4
